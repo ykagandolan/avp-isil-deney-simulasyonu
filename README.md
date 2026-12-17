@@ -81,6 +81,12 @@ Diğer ekran görüntüleri `ekran_goruntuleri/` klasöründedir.
 - **Sıfıra bölme kontrolü:** Deney 2'de m = 0, Deney 7'de d = 0, Deney 8'de P = 0 ve Deney 9'da m₁ = m₂ = 0 girilirse uyarı verilip değer yeniden istenir.
 - **Menü kontrolü:** Menü dışı seçimde (örn. 12, -3) ve harf girişinde uyarı verilir.
 
+- ## Yararlanılan Kaynaklar
+
+- Algoritmalar ve Programlama Proje Ödevi Dokümanı
+- Claude (kodlama, hata çözümü ve test desteği)
+
+
 ## Dosyalar
 
 ```
